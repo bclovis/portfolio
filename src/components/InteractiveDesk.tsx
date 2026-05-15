@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { SectionModal } from './SectionModal';
 import { Music, Car, Rocket, FileText, Folder, GraduationCap } from 'lucide-react';
 
@@ -29,7 +29,7 @@ export const InteractiveDesk = () => {
       id: 'education',
       label: 'Formation',
       icon: <GraduationCap className="w-5 h-5 md:w-6 md:h-6 text-brand-gold" />,
-      position: { left: '88%', top: '75%' },
+      position: { left: '88%', top: '65%' },
     },
     {
       id: 'about',
